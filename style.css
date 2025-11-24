@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 35px;
+  border-radius: 20px;
+  width: 450px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.title {
+  margin: 0;
+  font-size: 36px;
+  color: #ffda79;
+}
+
+.word {
+  font-size: 32px;
+  letter-spacing: 12px;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.msg {
+  font-size: 22px;
+  height: 28px;
+  margin-bottom: 10px;
+}
+
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.letter-grid button {
+  padding: 12px;
+  font-size: 18px;
+  background: #333;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.letter-grid button:hover {
+  transform: translateY(-3px);
+  background: #555;
+}
+
+.letter-grid button:disabled {
+  background: #777;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.restart {
+  margin-top: 25px;
+  padding: 12px 25px;
+  font-size: 18px;
+  background: #ff4d4d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s;
+}
+
+.restart:hover {
+  background: #ff9999;
+  transform: scale(1.05);
+}
+
+/* Hangman drawing */
+.hangman-draw {
+  height: 220px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.gallow {
+  width: 120px;
+  height: 10px;
+  background: #fff;
+  border-radius: 10px;
+  margin: auto;
+}
+
+.rope {
+  width: 4px;
+  height: 40px;
+  background: #fff;
+  margin: auto;
+}
+
+.body-part {
+  display: none;
+  background: #fff;
+  position: absolute;
+}
+
+.head {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.body {
+  width: 6px;
+  height: 65px;
+  top: 98px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.left-arm,
+.right-arm {
+  width: 45px;
+  height: 6px;
+  top: 115px;
+}
+
+.left-arm {
+  left: 50%;
+  transform-origin: left;
+  transform: rotate(-25deg);
+}
+
+.right-arm {
+  right: 50%;
+  transform-origin: right;
+  transform: rotate(25deg);
+}
+
+.left-leg,
+.right-leg {
+  width: 45px;
+  height: 6px;
+  top: 165px;
+}
+
+.left-leg {
+  left: 50%;
+  transform-origin: left;
+  transform: rotate(40deg);
+}
+
+.right-leg {
+  right: 50%;
+  transform-origin: right;
+  transform: rotate(-40deg);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

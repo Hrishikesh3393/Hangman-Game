@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hangman Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-card">
+      <h1 class="title">🎮 Hangman</h1>
+
+      <div class="hangman-draw">
+        <div class="gallow"></div>
+        <div class="rope"></div>
+        <div class="head body-part"></div>
+        <div class="body body-part"></div>
+        <div class="left-arm body-part"></div>
+        <div class="right-arm body-part"></div>
+        <div class="left-leg body-part"></div>
+        <div class="right-leg body-part"></div>
+      </div>
+
+      <p id="wordDisplay" class="word"></p>
+      <p id="message" class="msg"></p>
+
+      <div id="letters" class="letter-grid"></div>
+
+      <button id="restartBtn" class="restart">🔁 New Word</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
